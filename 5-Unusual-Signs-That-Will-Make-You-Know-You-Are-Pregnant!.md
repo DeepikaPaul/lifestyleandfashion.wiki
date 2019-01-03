@@ -13,7 +13,8 @@ Breast acne is very common in women and it starts at a very early stage of pregn
 
 **Pimples On Chest During Pregnancy**
 
-[Pimple on breast](https://www.popxo.com/2017/05/how-to-get-rid-of-and-cover-chest-acne-tips/) is one common problem that you will get in the early stage of your pregnancy. But the sad news is, if you will have chest acne in the early stage of your pregnancy, then it is likely to last until you have given birth to your baby. But it will quickly get cleared up just after the pregnancy, all you need to do is keep the area clean, but be sure to be gentle on the skin and don’t use a scrub as the skin is very sensitive at this point of time.
+[Pimple on breast during pregnancy](https://www.popxo.com/2017/05/how-to-get-rid-of-and-cover-chest-acne-tips/) is one common problem that you will get in the early stage. But the sad news is, if you will have chest acne in the early stage of your pregnancy, then it is likely to last until you have given birth to your baby. But it will quickly get cleared up just after the pregnancy, all you need to do is keep the area clean, but be sure to be gentle on the skin and don’t use a scrub as the skin is very sensitive at this point of time.
+
 
 **Waking up hot**
 
