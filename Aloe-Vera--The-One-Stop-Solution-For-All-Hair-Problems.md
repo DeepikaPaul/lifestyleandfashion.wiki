@@ -2,10 +2,13 @@ Aloe Vera has amazing effects on our body. From health to hair, you name it and 
 
 **How is Aloe Vera Beneficial for Hair?**
 
-Aloe Vera helps in improving hair health, the proteolytic enzymes in the gel help heal and repair damage scalp cells.* 
-The aloe vera helps to keep hair thick and voluminous by preventing hair fall and hair shedding.* 
-The antifungal properties in Aloe Vera treats dandruff, flaking, scalp irritation and aggravation.* 
-The proteins, vitamins and minerals help nourishing hair follicles.* 
+Aloe Vera helps in improving hair health, the proteolytic enzymes in the gel help heal and repair damage scalp cells.
+
+The aloe vera helps to keep hair thick and voluminous by preventing hair fall and hair shedding.
+
+The antifungal properties in Aloe Vera treats dandruff, flaking, scalp irritation and aggravation.
+
+The proteins, vitamins and minerals help nourishing hair follicles. 
 
 **How to Use Aloe Vera on Hair?**
 
