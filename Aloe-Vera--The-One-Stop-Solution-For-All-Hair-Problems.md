@@ -12,7 +12,7 @@ The proteins, vitamins and minerals help nourishing hair follicles.
 
 **How to Use Aloe Vera on Hair?**
 
-Aloe Vera can be used in various combinations on hair. If you are wondering ‘How to make hair silky?’ Aloe Vera can be one of the solutions to go for.   
+Aloe Vera can be used in various combinations on hair. If you are wondering ‘[How to make hair silky](https://www.popxo.com/2018/08/easy-and-simple-tricks-to-make-your-hair-silky-and-smooth/)?’ Aloe Vera can be one of the solutions to go for.   
 
 **1. Honey and Aloe Vera**
 
